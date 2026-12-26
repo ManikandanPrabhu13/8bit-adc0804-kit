@@ -74,7 +74,7 @@ Live demonstration showing the wooden enclosure, push-button trigger, and binary
 ## Hardware & Circuit Diagrams
 
 ### 1. Final Hardware Prototype (Wooden Enclosure)
-![Final Hardware](images/01_final_hardware_enclosure.jpg)
+![Final Hardware](images/01_final_hardware_enclosure.png)
 
 ### 2. Final Circuit Diagram
 ![Final Circuit](images/02_final_circuit_diagram.png)
